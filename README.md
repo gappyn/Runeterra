@@ -2,7 +2,7 @@
 
 Um RPG de mesa feito por fãs, ambientado em **Runeterra** (League of Legends). Este repositório guarda o site da campanha: a Forja de Campeões (criação de personagem), as páginas de Lore e de Regras e o Escudo do Mestre.
 
-Site publicado: https://fabiopego1.github.io/Runeterra/
+Site publicado: https://gappyn.github.io/Runeterra/
 
 ## O que tem no site
 
